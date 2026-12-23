@@ -1,0 +1,18 @@
+{
+  "id": "mara-v1",
+  "name": "Mara",
+  "head": "rounded square",
+  "hair": "short charcoal bob, diagonal fringe",
+  "outfit": "muted teal sleeveless vest with ochre square pocket, gray simple trousers",
+  "palette": {
+    "paper": "#FAF9F6",
+    "line": "#17191B",
+    "light": "#E6E5E0",
+    "gray": "#9C9D99",
+    "teal": "#547974",
+    "ochre": "#C6A463",
+    "skin": "#F0E9DB"
+  },
+  "geometry_version": 2,
+  "rendering": "editable deterministic 2D puppet"
+}

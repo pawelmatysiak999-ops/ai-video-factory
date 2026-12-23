@@ -1,0 +1,65 @@
+{
+  "id": "quiet-lines-v1",
+  "name": "Quiet Lines",
+  "version": 1,
+  "created_at": "2026-01-01T00:00:00+00:00",
+  "palette": {
+    "paper": "#FAF9F6",
+    "line": "#17191B",
+    "light": "#E6E5E0",
+    "gray": "#9C9D99",
+    "teal": "#547974",
+    "ochre": "#C6A463",
+    "skin": "#F0E9DB"
+  },
+  "character": {
+    "id": "mara-v1",
+    "name": "Mara",
+    "head": "rounded square",
+    "hair": "short charcoal bob, diagonal fringe",
+    "outfit": "muted teal sleeveless vest with ochre square pocket, gray simple trousers",
+    "palette": {
+      "paper": "#FAF9F6",
+      "line": "#17191B",
+      "light": "#E6E5E0",
+      "gray": "#9C9D99",
+      "teal": "#547974",
+      "ochre": "#C6A463",
+      "skin": "#F0E9DB"
+    },
+    "geometry_version": 2,
+    "rendering": "editable deterministic 2D puppet"
+  },
+  "references": [
+    {
+      "id": "ref-01",
+      "file": "references/user_style_01.png",
+      "sha256": "ddb8526056c2003f8b234aa1a08fe05d55bd39407557ee119f93f252549407b3",
+      "approved": true,
+      "role": "style_only",
+      "approval_source": "original programmatic illustration",
+      "identity_use": false,
+      "composition_use": false
+    },
+    {
+      "id": "ref-02",
+      "file": "references/user_style_02.png",
+      "sha256": "ac0c94df0392c226bffa4eee08720c80fb96529c1102ff0437b29cdf554d1309",
+      "approved": true,
+      "role": "style_only",
+      "approval_source": "original programmatic illustration",
+      "identity_use": false,
+      "composition_use": false
+    }
+  ],
+  "positive": "minimalist educational 2D line illustration, flat vector drawing, clean bold black contours, warm white background, very sparse scene, only white light gray muted teal and ochre, large empty space, simple geometric objects, no gradients, no textures, no characters",
+  "negative": "photography, 3d, render, realistic, cinematic, detailed, intricate, busy, clutter, saturated colors, orange, neon, gradients, grain, texture, hatching, shading, person, human, face, text, watermark, logo",
+  "checkpoint": "sd_xl_base_1.0.safetensors",
+  "steps": 24,
+  "cfg": 5.0,
+  "weight": 0.7,
+  "denoise": 0.58,
+  "weight_type": "style transfer",
+  "production_approved": false,
+  "review_status": "four-frame-user-review-pending"
+}

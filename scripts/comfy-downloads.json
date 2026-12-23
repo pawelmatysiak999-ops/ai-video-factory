@@ -1,0 +1,14 @@
+{
+  "release": "v0.44.0",
+  "comfy": {
+    "url": "https://github.com/Comfy-Org/ComfyUI/releases/download/v0.44.0/ComfyUI_windows_portable_nvidia.7z",
+    "size": 2054382457,
+    "sha256": "7170c2db49c182a81adcc051e80234f99dd891656fb200737f87797876348f96"
+  },
+  "model": {
+    "url": "https://huggingface.co/ByteDance/SDXL-Lightning/resolve/c9a24f48e1c025556787b0c58dd67a091ece2e44/sdxl_lightning_4step.safetensors",
+    "size": 6938040682,
+    "sha256": "e0d996ee0013e79d9d3561f50fcafb9a17e3ff07b780358e3b66d67932c4d490"
+  },
+  "disk_required_gb": 30
+}
