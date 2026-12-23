@@ -90,8 +90,8 @@ class ProjectSettingsTests(unittest.TestCase):
             self.assertEqual(saved_b["weight"], original_weight)
             self.assertFalse(saved_a["references"][0]["approved"])
             self.assertTrue(saved_b["references"][0]["approved"])
-            self.assertTrue(all(file.is_relative_to(a) for _, file in verified_references(saved_a, folder_a)))
-            self.assertTrue(all(file.is_relative_to(b) for _, file in verified_references(saved_b, folder_b)))
+            self.assertTrue(all(file.is_relative_to(a.resolve()) for _, file in verified_references(saved_a, folder_a)))
+            self.assertTrue(all(file.is_relative_to(b.resolve()) for _, file in verified_references(saved_b, folder_b)))
         self.assertEqual(template.read_bytes(), before)
 
     def test_background_checkpoints_use_their_own_sampling_settings(self):
