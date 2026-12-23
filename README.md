@@ -76,6 +76,22 @@ See [dependency and model licensing](docs/LICENSING.md) and [Python dependency m
 
 **Reference workflow:** Add approved character references in the asset library and select them in project settings for FLUX. Optionally assign prop and location references per shot. Quiet Lines is a separate four-frame style test accessible in the style tab.
 
+## Check your installation
+
+Run the diagnostics from the repository root
+
+```bash
+python -m ai_video_factory.doctor
+```
+
+To also check the configured local ComfyUI and Ollama endpoints, run
+
+```bash
+python -m ai_video_factory.doctor --services
+```
+
+The optional service check expects both services to be running. The command exits with a nonzero status if a requested check fails. It does not download models.
+
 ## Tests
 
 ```bash
